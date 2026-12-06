@@ -164,3 +164,122 @@ box-sizing: border-box;
         font-size: 18px;
     }
 }
+.secret-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-image: url("img/IMG_7120.jpg");
+}
+
+.secret-card {
+    width: 92%;
+    max-width: 420px;
+    padding: 32px 22px;
+    border-radius: 24px;
+    background-color: #f4cbd8;
+    text-align: center;
+}
+
+.secret-title {
+    font-size: 20px;
+    line-height: 1.4;
+    color: #2c101b;
+    margin-bottom: 14px;
+}
+
+.secret-subtitle {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #3a1826;
+    margin-bottom: 14px;
+}
+
+.secret-question {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #240b15;
+    margin-bottom: 20px;
+}
+
+.secret-input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 3px solid #eab3c6;
+    background-color: #ffffff;
+    color: #240b15;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.secret-btn {
+    width: 100%;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 14px;
+    background-color: #2d0916;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.secret-error {
+    margin-top: 14px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #9e1b32;
+}
+
+.secret-hint {
+    margin-top: 8px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #4a2333;
+}
+.confirm-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+       background-image: url("img/IMG_7120.jpg");
+}
+
+.confirm-box {
+    max-width: 460px;
+    width: 100%;
+    padding: 28px 24px;
+    border: 3px solid #3b2638;
+    border-radius: 12px;
+    background: #f7c6d4;
+    text-align: center;
+    box-shadow: 0 8px 0 rgba(59, 38, 56, 0.35);
+}
+
+.confirm-text {
+    margin: 0 0 24px;
+    line-height: 1.5;
+}
+
+.confirm-buttons {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+}
+
+.confirm-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 2px solid #3b2638;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    background: #4b2d47;
+    cursor: pointer;
+}
+
+.confirm-btn:hover {
+    filter: brightness(1.1);
+}

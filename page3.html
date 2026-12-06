@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Секретный вопрос</title>
+    <link rel="stylesheet" href="style.css?v=3">
+    <script src="page3.js"></script>
+</body>
+</html>
+</head>
+<body class="secret-body">
+    <main class="pink-card secret-card">
+        <h1 class="secret-title">Секретный вопрос :lock:</h1>
+        <p class="secret-subtitle">Чтобы открыть подарок, ответь на вопрос:</p>
+        <p class="secret-question">Где мы впервые познакомились?</p>
+
+        <input
+            type="text"
+            id="secret-answer"
+            class="secret-input"
+            placeholder="Твой ответ"
+            autocomplete="off"
+        >
+
+        <button type="button" id="check-secret-btn" class="secret-btn">Проверить</button>
+        <p id="secret-error" class="secret-error" hidden></p>
+        <p id="secret-hint" class="secret-hint" hidden>подсказка: на стриме</p>
+    </main>
+    
+
+</body>
+</html>
