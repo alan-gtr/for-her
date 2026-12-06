@@ -3,14 +3,14 @@ margin: 0;
 padding: 0;
 box-sizing: border-box;
 }
-
 .promo_1 {
     position: relative;
     width: 100%;
     min-height: 100vh;
+    background-color: #140b16; /* тёмный фон, если картинка ещё грузится */
     background-image: url("img/IMG_7120.jpg");
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: center center;
     background-size: cover;
 }
 
@@ -35,7 +35,9 @@ box-sizing: border-box;
     outline: 2px solid #262423;
     font-weight: bold;
     letter-spacing: 4px;
+     box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25);
 }
+
 /* Центрируем карточку на второй странице поверх фона */
 .page2-bg {
     display: flex;
@@ -115,4 +117,33 @@ box-sizing: border-box;
 .pink-input:focus {
     border-color: #e11d48;
     box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.2); 
+}
+ /* Адаптив под мобильные экраны */
+@media (max-width: 480px) {
+    .promo_1 {
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .pink-card,
+    .ny-card,
+    .secret-card {
+        width: 100%;
+        max-width: 90%; /* Карточка станет значительно крупнее и солиднее на экране */
+        padding: 32px 20px;
+    }
+
+    .pink-title {
+        font-size: 20px;
+    }
+
+    .pink-input {
+        height: 52px;
+        font-size: 17px;
+    }
+
+    .pink-btn {
+        height: 50px;
+        font-size: 18px;
+    }
 }
