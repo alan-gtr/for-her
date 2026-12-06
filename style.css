@@ -2,7 +2,23 @@
 margin: 0;
 padding: 0;
 box-sizing: border-box;
-font-family: 'Press Start 2P', monospace;
+
+}
+@font-face {
+    font-family: "MinecraftSeven";
+    src: url("fonts/Minecraft Seven_2.ttf") format("truetype");
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "MinecraftSeven", monospace;
+}
+
+.pixel-text {
+    font-family: "MinecraftSeven", monospace;
 }
 .promo_1 {
     position: relative;
