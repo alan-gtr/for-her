@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Суши и роллы 🍣</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="veary9.css">
+</head>
+<body>
+    <main class="sushi-page">
+        <!-- Экран 1: Выбор категории -->
+        <section id="categoryScreen" class="sushi-card">
+            <h1 class="sushi-title">
+                ты выбрала тык3 значит ты хочешь суши/роллы?
+            </h1>
+
+            <div class="category-buttons">
+                <button type="button" id="openSushiBtn" class="sushi-btn">
+                    суши
+                </button>
+                <button type="button" id="openRollsBtn" class="sushi-btn">
+                    роллы
+                </button>
+            </div>
+
+            <a href="veary6.html" class="sushi-btn sushi-btn--back">
+                Вернуться
+            </a>
+        </section>
+
+        <!-- Экран 2: Список позиций с галочками -->
+        <section id="menuScreen" class="sushi-card sushi-card--menu hidden">
+            <h2 id="menuHeading" class="menu-heading">Суши 🍣</h2>
+            <p class="menu-subtitle">Популярные позиции в заведениях Казахстана</p>
+
+            <div id="itemsList" class="items-list"></div>
+
+            <div id="selectionStatus" class="selection-hint">
+                Нажми на то, что хочешь 👇
+            </div>
+
+            <button type="button" id="shareTgBtn" class="sushi-btn hidden">
+                Поделиться в Telegram
+            </button>
+
+            <p id="copyNotice" class="copy-notice hidden"></p>
+
+            <p class="menu-disclaimer">
+                Состав и названия могут отличаться в разных заведениях
+            </p>
+
+            <button type="button" id="backToCategoryBtn" class="sushi-btn sushi-btn--back">
+                Назад
+            </button>
+        </section>
+    </main>
+
+    <script src="veary9.js"></script>
+</body>
+</html>

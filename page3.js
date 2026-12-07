@@ -116,3 +116,42 @@ for (const p of pieces) {
 
     cancelAnimationFrame(animationId);
     update();
+
+
+
+
+
+
+
+
+    document.addEventListener("DOMContentLoaded", () => {
+    const buttons = document.querySelectorAll(".gift-btn");
+    const resultEl = document.getElementById("gift-result");
+
+    const GIFTS = {
+        gift1: "Подарок №1 — впиши сюда свой вариант 1!",
+        gift2: "Подарок №2 — впиши сюда свой вариант 2!",
+        gift3: "Подарок №3 — впиши сюда свой вариант 3!",
+        gift4: "Подарок №4 — впиши сюда свой вариант 4!",
+        minigame: "Бонусная мини-игра скоро откроется! 🎮"
+    };
+
+    if (!resultEl) return;
+
+    buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+            const key = btn.dataset.gift;
+            const message = GIFTS[key];
+
+            if (!message) return;
+
+            resultEl.textContent = message;
+            resultEl.hidden = false;
+
+            // Если захочешь, чтобы "Мини-игра с бонусом" вела на отдельную страницу:
+            // if (key === "minigame") {
+            //     window.location.href = "minigame.html";
+            // }
+        });
+    });
+});
