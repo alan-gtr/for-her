@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини-игра с бонусом 🎮</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="veary11.css">
+</head>
+<body>
+    <main class="minigame-page">
+        <section class="minigame-card">
+            <h1 class="minigame-title">Лови сердечки 💗</h1>
+            <p class="minigame-subtitle">
+                Тапай по 💗 и 🌸 за 10 сек! 3 бомбочки 💣 — проигрыш.
+            </p>
+
+            <div class="minigame-hud">
+                <div id="scoreDisplay">Очки: 0</div>
+                <div id="livesDisplay">❤️❤️❤️</div>
+                <div id="timerDisplay">⏱ 10с</div>
+            </div>
+
+            <div id="gameArena" class="game-arena">
+                <button id="startGameBtn" type="button" class="game-overlay-btn">
+                    Начать игру
+                </button>
+            </div>
+
+            <div id="resultPanel" class="result-panel hidden">
+                <p id="resultText" class="result-text"></p>
+
+                <label for="wishInput" class="wish-label">Что бы ты ещё хотела на Новый год?</label>
+                <div class="wish-row">
+                    <input
+                        id="wishInput"
+                        type="text"
+                        class="wish-input"
+                        placeholder="Напиши своё желание..."
+                    >
+                    <button id="sendTgBtn" type="button" class="send-tg-btn">
+                        Отправить в ТГ
+                    </button>
+                </div>
+
+                <p id="tgStatus" class="tg-status hidden"></p>
+
+                <button id="retryBtn" type="button" class="game-btn hidden">
+                    Сыграть ещё раз
+                </button>
+            </div>
+
+            <a href="veary6.html" class="game-btn back-btn">Вернуться</a>
+        </section>
+    </main><script src="veary11.js"></script>
+</body>
+</html>

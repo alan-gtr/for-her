@@ -1,0 +1,183 @@
+.minigame-page {
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background-image: linear-gradient(rgba(15, 10, 20, 0.35), rgba(15, 10, 20, 0.35)), url("blossoms-bg.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url("img/IMG_7120.jpg");
+}
+
+.minigame-card {
+    max-width: 420px;
+    width: 100%;
+    padding: 24px 18px 20px;
+    border-radius: 24px;
+    background: rgba(247, 198, 212, 0.94);
+    color: #24131d;
+    text-align: center;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+    box-sizing: border-box;
+}
+
+.minigame-title {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.minigame-subtitle {
+    margin: 0 0 14px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;}
+
+.minigame-hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: rgba(52, 21, 34, 0.12);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.game-arena {
+    position: relative;
+    width: 100%;
+    height: 290px;
+    border-radius: 16px;
+    background: rgba(255, 240, 245, 0.85);
+    border: 2px solid #341522;
+    overflow: hidden;
+    touch-action: manipulation;
+}
+
+.game-overlay-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 14px 24px;
+    border: none;
+    border-radius: 14px;
+    background: #341522;
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 0 rgba(20, 6, 12, 0.45);
+}
+
+.falling-item {
+    position: absolute;
+    top: -44px;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    border: none;
+    background: transparent;
+    padding: 4px;
+    transition: transform 0.08s ease, opacity 0.12s ease;
+}
+
+.falling-item:active {
+    transform: scale(1.25);
+}
+
+.result-panel {
+    margin-top: 14px;
+    padding: 14px 12px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.72);
+    text-align: left;
+}
+
+.result-text {
+    margin: 0 0 12px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #24131d;
+}
+
+.wish-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.wish-row {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+}
+
+.wish-input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 2px solid #341522;
+    border-radius: 12px;
+    background: #fff;
+    color: #24131d;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.send-tg-btn{
+    padding: 10px 14px;
+    border: none;
+    border-radius: 12px;
+    background: #341522;
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: 0 4px 0 rgba(20, 6, 12, 0.45);
+}
+
+.tg-status {
+    margin: 8px 0 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: #341522;
+}
+
+.game-btn {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    padding: 13px 16px;
+    border: none;
+    border-radius: 14px;
+    background: #341522;
+    color: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+    cursor: pointer;
+    box-shadow: 0 5px 0 rgba(20, 6, 12, 0.45);
+}
+
+.hidden {
+    display: none;
+}
